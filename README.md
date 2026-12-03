@@ -16,7 +16,7 @@ This repository contains all my assignment notebook, data analysis, and code dev
 
 [Assignment 5: Exploratory Data Analysis](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_2_05_Exploratory_Data_Analysis.ipynb)
 
-[Assignment 6: Decision Trees]
+[Assignment 6: Decision Trees](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_4_01_Decision_Trees.ipynb)
 
 
 
