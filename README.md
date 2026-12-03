@@ -8,6 +8,7 @@ This repository contains all my assignment notebook, data analysis, and code dev
 
 [Assignment 1: Data and Feature Engineering](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_2_01_data_and_feature_engineering_in_pandas.ipynb)
 
+[Assignment 2: Joining DataFrames](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_2_02_Joining_DataFrames.ipynb)
 
 [Assignment 5: Exploratory Data Analysis](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_2_05_Exploratory_Data_Analysis.ipynb)
 
