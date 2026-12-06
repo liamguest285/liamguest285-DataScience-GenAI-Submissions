@@ -18,6 +18,7 @@ This repository contains all my assignment notebook, data analysis, and code dev
 
 [Assignment 6: Decision Trees](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_4_01_Decision_Trees.ipynb)
 
+[Assignment 7: Modelling Hackathon](https://github.com/liamguest285/liamguest285-DataScience-GenAI-Submissions/blob/main/Copy_of_5_02_Modelling_Hackathon.ipynb)
 
 
 
